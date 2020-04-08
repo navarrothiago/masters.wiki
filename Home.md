@@ -7,4 +7,4 @@ Here you see everything about the first steps:
 * Setup environment
 * Installation procedures
 * Execution ecosystem 
-* Validation of OAI solution
+* Basic validation of OAI (EPC + eNodeB) solution using COTS UE
