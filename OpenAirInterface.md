@@ -1,17 +1,14 @@
-In the official repository, you find an [exemple of full deployment of the OpenAirInterface System](https://github.com/OPENAIRINTERFACE/openair-cn/wiki/Full-Deployment-of-OAI-system).
-
-Here you are going to find another one.
+In the official repository, you find an [exemple of full deployment of the OpenAirInterface System](https://github.com/OPENAIRINTERFACE/openair-cn/wiki/Full-Deployment-of-OAI-system). Here you are going to find another one.
 
 All the following text is based on the openAirInterface official documentation available in [openair-cn](https://github.com/OPENAIRINTERFACE/openair-cn/wiki/), [openair-cn-cups](https://github.com/OPENAIRINTERFACE/openair-cn-cups/wiki/),  [openairinterface5g](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/). 
 
-## Test Environment
+# Test Environment
 
 ![Experimental-environment](https://media.githubusercontent.com/media/navarrothiago/masters/master/imgs/experimental-environment.png)
 
-### Hardware
+## Hardware
 
 For more information about hardware requirements for eNBs and UE, see [here](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/OpenAirSystemRequirements#hardware-requirements-readme).
-
 For more information about hardware requirements for EPC, see (**I have not found it!!**).
 
 **Host1**
@@ -22,7 +19,8 @@ For more information about hardware requirements for EPC, see (**I have not foun
 * USB: v3.0 Host Controller
 * VM1 - EPC: CPU: 2 core
 * VM1 - EPC: Memory: 2GB
-* VM1 - EPC: Network Device:
+* VM1 - EPC: Virtual Network Device-1
+* VM1 - EPC: Virtual Network Device-2
 
 **Host2**
 * CPU: Intel(R) Core(TM) i7-2637M CPU **(NOT RECOMEND BY OAI)**
@@ -30,13 +28,13 @@ For more information about hardware requirements for EPC, see (**I have not foun
 * Network Device-1: Intel Wireless Centrino Advanced-N 6230
 * USB: v3.0 Host Controller
 
-###  Other Devices
+##  Other Devices
 
 * USRP B210
 * Wireless AP Router
 * UE COTS - Motorola MotoG7
 
-### Software
+## Software
 
 For more informataion about operating system, see [here](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/OpenAirKernelMainSetup#recommended-operating-system-versions) for eNB and [here](https://github.com/OPENAIRINTERFACE/openair-cn/wiki/OpenAirSoftwareSupport) for the core network.
 
@@ -61,10 +59,10 @@ For more informataion about operating system, see [here](https://gitlab.eurecom.
 
 Now, it is possible to create the virtual machine using KVM. You can use a GUI like Virtual Machine Manager or CLI with QEMU API, for instance. See [here](https://help.ubuntu.com/community/KVM/VirtManager) how to create a virtual machine with ubuntu operating system. Guest hardware information (e.g. number of core, memory) see [here](#hwHost1).
 
-Check if the you added adicional NIC and configured correctly, as described below.
+Check if the there is a connection configuratation as described below.
 ![vmm-connection](https://github.com/navarrothiago/masters/blob/master/imgs/vmm-connection-details.png)
 
-Besided, check if the you added adicional NIC and configured correctly, as described below.
+Besides, check if the you there is an adicional NIC and configured correctly, as described below.
 ![nic1](https://github.com/navarrothiago/masters/blob/master/imgs/vmm-nic1.png)
 ![nic2](https://github.com/navarrothiago/masters/blob/master/imgs/vmm-nic2.png)
 
