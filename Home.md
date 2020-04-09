@@ -4,7 +4,7 @@
 
 ## OAI - OpenAirInterface
 Here you see everything about the first steps: 
-* Environment setup
-* Installation procedures
-* Execution ecosystem 
-* Basic validation of OAI (EPC + eNodeB) solution using COTS UE
+* Test environment description
+* Installation procedures for EPC and eNBs
+* Optimized deployment and execution OAI System
+* Basic validation of OAI System using a COTS UE
