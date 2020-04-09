@@ -1,9 +1,9 @@
 In the official repository, you find an [exemple of full deployment of the OpenAirInterface System](https://github.com/OPENAIRINTERFACE/openair-cn/wiki/Full-Deployment-of-OAI-system). Here you are going to find another one.
 
 All the following text is based on the openAirInterface official documentation available in
-*[openair-cn](https://github.com/OPENAIRINTERFACE/openair-cn/wiki/)
-*[openair-cn-cups](https://github.com/OPENAIRINTERFACE/openair-cn-cups/wiki/)
-*[openairinterface5g](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/)
+* [openair-cn](https://github.com/OPENAIRINTERFACE/openair-cn/wiki/)
+* [openair-cn-cups](https://github.com/OPENAIRINTERFACE/openair-cn-cups/wiki/)
+* [openairinterface5g](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/)
 
 # Test Environment
 
