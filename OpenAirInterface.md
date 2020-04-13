@@ -5,7 +5,7 @@ All the following text is based on the openAirInterface official documentation a
 * [openair-cn-cups](https://github.com/OPENAIRINTERFACE/openair-cn-cups/wiki/)
 * [openairinterface5g](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/)
 
-# Test Environment
+# 1. Test Environment
 
 ![Experimental-environment](https://media.githubusercontent.com/media/navarrothiago/masters/master/imgs/experimental-environment.png)
 
@@ -126,4 +126,28 @@ network:
                 addresses: [8.8.8.8,8.8.4.4]
     version: 2
 
+```
+# 2. EPC Image Setup #
+
+## 2.1. Build Stage ##
+
+This stage is similar to the following chapters:
+
+- [HSS Installation](https://github.com/OPENAIRINTERFACE/openair-cn/wiki/OpenAirSoftwareSupport#install-hss)
+- [MME Installation](https://github.com/OPENAIRINTERFACE/openair-cn/wiki/OpenAirSoftwareSupport#install-mme)
+- [SPGW-CUPS Installation](https://github.com/OPENAIRINTERFACE/openair-cn-cups/wiki/OpenAirSoftwareSupport#install-spgw-u)
+
+Nothing particular at this stage.
+
+At the time of writing, the following tags were used:
+
+```bash
+cd
+git clone https://github.com/OPENAIRINTERFACE/openair-cn.git
+cd openair-cn
+git checkout 2020.w15
+cd
+git clone https://github.com/OPENAIRINTERFACE/openair-cn-cups.git
+cd openair-cn-cup
+git checkout v1.0.0
 ```
