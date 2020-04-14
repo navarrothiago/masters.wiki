@@ -3,7 +3,7 @@
 ***
 
 ## OAI - OpenAirInterface
-Here you see are going to see about:
+Here you will find procedures for OAI full deployment, as describe below:
 * One test environment description
 * Installation procedures for EPC and eNBs
 * Optimized deployment and execution OAI System
